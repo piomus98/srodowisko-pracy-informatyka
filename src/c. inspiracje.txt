@@ -1,0 +1,35 @@
+c. Inspiracje
+
+i. Inspiracje (słowa, skojarzenia, pomysły):
+- prostota
+- edukacja
+- automatyzacja rutynowych zadań
+- modularność
+- czytelność
+- szybki prototyp
+- dostępność (łatwe uruchomienie)
+- uczący się interfejs (feedback)
+
+ii. Krótka lista elementów projektu:
+- interfejs użytkownika (GUI lub web)
+- warstwa logiki biznesowej
+- warstwa danych (pliki / baza danych)
+- moduł konfiguracji
+- moduł testów automatycznych
+- dokumentacja podstawowa (README, instrukcja uruchomienia)
+
+iii. Wstępne dane wejściowe (przykłady):
+- lista kategorii (np. "Edukacja", "Narzędzia", "Rozrywka")
+- lista funkcji (np. "dodawanie wpisu", "wyszukiwanie", "filtracja", "eksport CSV")
+- parametry konfiguracji (np. język aplikacji, ścieżka zapisu danych)
+- przykładowy zestaw testowy (kilka scenariuszy użytkownika)
+
+iv. Lista źródeł pomysłu:
+- własna potrzeba: ułatwienie organizacji zadań i ćwiczeń
+- znajomy / kolega: sugestia uproszczenia codziennych workflow
+- przypadek: zaobserwowany brak prostych narzędzi w danej niszy
+- inspiracja z internetu: podobne projekty open-source i tutoriale
+
+Uwagi:
+- To są pomysły początkowe — można je rozszerzać i priorytetyzować.
+- Jeśli chcesz, mogę rozwinąć któryś punkt w szczegółowy backlog lub przygotować makietę interfejsu.

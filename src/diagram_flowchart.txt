@@ -1,0 +1,40 @@
++----------------------+
+|        START         |
++----------------------+ 
+          |
+          v
++---------------------------+
+| Zbieranie wymagań         |
++---------------------------+
+          |
+          v
++---------------------------+
+| Projekt architektury      |
++---------------------------+
+          |
+          v
++-------------------------------------------+
+| Implementacja                              |
+| - Interfejs użytkownika (UI)               |
+| - Logika biznesowa                         |
+| - Baza danych / przechowywanie             |
++-------------------------------------------+
+          |
+          v
++---------------------------+
+| Testy i walidacja         |
++---------------------------+
+          |
+          v
++---------------------------+
+| Wdrożenie                 |
++---------------------------+
+          |
+          v
++----------------------+
+|         KONIEC       |
++----------------------+ 
+
+Legenda:
+- Prostota przedstawia główne etapy projektu.
+- Poszczególne bloki można rozwijać dodając podzadania (np. typy testów, środowiska wdro7Ceniowe).
