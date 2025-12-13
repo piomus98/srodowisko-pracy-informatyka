@@ -80,6 +80,3 @@ użytkownicy poszukujący prostych narzędzi do organizacji pracy,
 
 twórcy prototypów i małych projektów.
 
-Źródła inspiracji
-
-Projekt powstał z realnej potrzeby uproszczenia organizacji zadań, obserwacji braków w dostępnych narzędziach oraz inspiracji projektami open-source i materiałami edukacyjnymi.
