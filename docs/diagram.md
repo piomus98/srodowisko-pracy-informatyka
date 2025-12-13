@@ -3,10 +3,9 @@
 ```mermaid
 flowchart TD
     START([START])
-
     A[Zbieranie wymagań]
     B[Projekt architektury]
-    C[Implementacja<br/>- Interfejs użytkownika (UI)<br/>- Logika biznesowa<br/>- Baza danych / przechowywanie]
+    C[Implementacja<br>– Interfejs użytkownika (UI)<br>– Logika biznesowa<br>– Baza danych / przechowywanie]
     D[Testy i walidacja]
     E[Wdrożenie]
     END([KONIEC])
